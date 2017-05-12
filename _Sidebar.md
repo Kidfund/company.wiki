@@ -1,6 +1,6 @@
 * Home
 * Employees
-* * New Hire Onboarding
+  * New Hire Onboarding
 * Software & Tools
-* * All
-* * Google Drive
+  * All
+  * Google Drive
