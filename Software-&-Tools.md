@@ -56,3 +56,5 @@
 * [Xcode](https://geo.itunes.apple.com/us/app/xcode/id497799835?mt=12&at=11laRZ&ct=afp15 "Xcode") - App Dev
 * [PHPStorm](https://www.jetbrains.com/phpstorm/ "PHPStorm") - API dev
 * [Kaleidoscope](http://www.kaleidoscopeapp.com/ "Kaleidoscope") - Diff tool
+* [Paw](https://paw.cloud/ "Paw") - Web API Harness
+* [SequelPro](https://www.sequelpro.com/ "SequelPro") - For your inner DBA
