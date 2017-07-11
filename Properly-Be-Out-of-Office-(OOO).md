@@ -2,7 +2,7 @@ Follow this process when you will be OOO (Out of Office) for vacation, doc appoi
 
 ## 1. Ask for approval from your manager
 
-This can be done via email or slack
+This can be done via email or Slack.
  
 *NOTE*: Managers will do their best to grant PTO time as requested, but cannot be guaranteed. Subject to projects, deadlines, and if others are already scheduled to be out of the office.
 
