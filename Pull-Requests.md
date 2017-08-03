@@ -62,7 +62,7 @@ You can read instructions on how to create a pull request in [GitHub via their h
 
     #### Pivotal tracker
     
-    * When a ticket is done and ready for review, click `Finish`
+    * On the associated ticket, click `Finish`
     
     #### Github
     
@@ -76,17 +76,19 @@ You can read instructions on how to create a pull request in [GitHub via their h
 
 3. ### Code review that requires changes
 
-    * If a pull request requires changes, the reviewer will:
-        * Add the label: `WIP`
-	* Leave detailed descriptions as to what changes need to be made and why
+    If a pull request requires changes, the reviewer will:
+    
+    * Add the label: `WIP`
+    * Leave detailed descriptions as to what changes need to be made and why
     * Once the changes are made, the `WIP` label can be removed
     * The reviewers should be notified that the code can be reviewed again
 
 4. ### Successful code review
 
-    * If a code review is successful, the reviewer will:
-        * Remove the `In Review` label
-	* Add the label `Ready to Merge`
+    If a code review is successful, the reviewer will:
+    
+    * Remove the `In Review` label
+    * Add the label `Ready to Merge`
 
 5. ### After the code review
 
