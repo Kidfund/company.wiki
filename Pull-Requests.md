@@ -70,9 +70,10 @@ You can read instructions on how to create a pull request in [GitHub via their h
 
 2. ### During a code review
 
-    * When the pull request is being reviewed, a reviewer will:
-        * Remove the label `Ready for Review`
-        * Add the label `In Review`
+    When the pull request is being reviewed, a reviewer will:
+        
+    * Remove the label `Ready for Review`
+    * Add the label `In Review`
 
 3. ### Code review that requires changes
 
@@ -95,7 +96,7 @@ You can read instructions on how to create a pull request in [GitHub via their h
     #### Github
 
     * The pull request is merged
-    * After the pull request is merged, please delete the feature branch 
+    * The feature branch is deleted
 
     #### Pivotal tracker
     
