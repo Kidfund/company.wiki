@@ -15,7 +15,7 @@ If any of the CI tasks fail, please fix them before requesting a code review.
 * Verify that the origin of the feature branch is `dev/develop`
 * All files adhere to coding standards
 * All files have an associated unit test with 100% code coverage
-* An entry describing the content of the work completed is added to the projects changelog
+* A changelog entry is added describing the work completed
 * __review your own code__ before asking someone else to
 
 ## Submitting a pull request
