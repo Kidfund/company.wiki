@@ -12,7 +12,13 @@ dev/123456789-some-ticket-description
 
 ## Quality code
 
+### Coding standards
+
 Please adhere to best practices and any associated coding standard requirements. Coding standards are dictated per project and are __not optional__.
+
+### Unit tests
+
+100% code coverage or better.
 
 ## Submitting changes
 
