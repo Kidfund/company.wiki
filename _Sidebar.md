@@ -6,4 +6,5 @@
   * [All](https://github.com/Kidfund/company/wiki/Software-&-Tools "All")
   * [Google Drive](https://github.com/Kidfund/company/wiki/Google-Drive "Google Drive")
 * Technology
+  * [Contribution Process](https://github.com/Kidfund/company/wiki/Contribution-Process)
   * [Pull Requests](https://github.com/Kidfund/company/wiki/Pull-Requests)
