@@ -10,6 +10,10 @@ dev/123456789-some-ticket-description
 * `123456789` is the unique pivotal tracker id.
 * `some-ticket-description` is a short description of the task at hand.
 
+## Quality code
+
+Please adhere to best practices and any associated coding standard requirements. Coding standards are dictated per project and are _not optional_.
+
 ## Submitting changes
 
 ### Committing code 
