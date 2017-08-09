@@ -20,4 +20,4 @@ dev/123456789-some-ticket-description
 * Commit messages must be in the format of `[#123456] Description of the work I just coded`
     * `123456` is the pivotal track id
 	
-Once your feature branch is pushed to the repository, you are ready to submit a [pull request](Pull Requests) in GitHub and have your code reviewed.
+Once your feature branch is pushed to the repository, you are ready to submit a [pull request](https://github.com/Kidfund/company/wiki/Pull-Requests) in GitHub and have your code reviewed.
