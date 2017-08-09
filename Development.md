@@ -19,6 +19,5 @@ dev/123456789-some-ticket-description
 * Commit messages are important and should be descriptive of the work you have completed
 * Commit messages must be in the format of `[#123456] Description of the work I just coded`
     * `123456` is the pivotal track id
-    * Commit message should be a meaningful and concise description of the changes being submitted
 	
 Once your feature branch is pushed to the repository, you are ready to submit a [pull request](Pull Requests) in GitHub and have your code reviewed.
