@@ -12,7 +12,7 @@ dev/123456789-some-ticket-description
 
 ## Quality code
 
-Please adhere to best practices and any associated coding standard requirements. Coding standards are dictated per project and are _not optional_.
+Please adhere to best practices and any associated coding standard requirements. Coding standards are dictated per project and are __not optional__.
 
 ## Submitting changes
 
